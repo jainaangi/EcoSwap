@@ -1,2 +1,10 @@
-# EcoSwap
-A platform connecting users with certified recyclers to list, bid, and collect old electronics, reducing e-waste. Built with React, Tailwind CSS, and JavaScript, with a clean, responsive interface.
+## EcoSwap
+
+This app was created using https://getmocha.com.
+Need help or want to join the community? Join our [Discord](https://discord.gg/shDEGBSe2d).
+
+To run the devserver:
+```
+npm install
+npm run dev
+```
